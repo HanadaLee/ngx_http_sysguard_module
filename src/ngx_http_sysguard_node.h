@@ -24,6 +24,9 @@ typedef struct {
     ngx_uint_t                       first;
     ngx_uint_t                       count;
     ngx_uint_t                       capacity;
+    double                           total;
+    double                           weighted;
+    unsigned                         recalculate:1;
 } ngx_http_sysguard_rt_t;
 
 
